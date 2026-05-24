@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UMKM Pasir Jaya</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+  <header class="navbar">
+
+    <div class="logo">
+      🌿 UMKM Pasir Jaya
+    </div>
+
+    <nav>
+      <a href="#">Beranda</a>
+      <a href="#">Produk</a>
+      <a href="#">Kontak</a>
+    </nav>
+
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>
+        Marketplace UMKM Pasir Jaya
+      </h1>
+
+      <p>
+        Produk lokal warga Pasir Jaya Cikupa.
+      </p>
+
+      <button>
+        Belanja Sekarang
+      </button>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+
+  </section>
+
+  <!-- PRODUK -->
+
+  <section class="produk">
+
+    <h2>Produk UMKM</h2>
+
+    <div class="produk-grid">
+
+      <!-- CARD -->
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1603046891744-1f76eb10aec2?q=80&w=800&auto=format&fit=crop">
+
+        <h3>Cabai Organik</h3>
+
+        <p>Rp 15.000</p>
+
+        <button onclick="addToCart()">
+          + Keranjang
+        </button>
+
+        <a href="https://wa.me/6281234567890" target="_blank">
+
+          <button class="wa">
+            WhatsApp
+          </button>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PAYMENT -->
+
+  <section class="payment">
+
+    <h2>Pembayaran</h2>
+
+    <div class="payment-grid">
+
+      <div class="pay-card">
+        💳 QRIS
+      </div>
+
+      <div class="pay-card">
+        🏦 Transfer
+      </div>
+
+      <div class="pay-card">
+        🚚 COD
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DARK MODE -->
+
+  <button class="dark-btn" onclick="darkMode()">
+    🌙 Dark Mode
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
